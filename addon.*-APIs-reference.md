@@ -100,10 +100,10 @@ Shows a notification to the user according to the options object.
 [Options object reference](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/notifications/NotificationOptions).  
 Note: for your convenience, neither specifying `buttons` and `requireInteraction` throws on Firefox.
 ### addon.notifications.update(stringNotificationId, optionsObject)
-Returns `true` if succeeded, `false` if not.  
+Returns a promise that resolves to `true` if succeeded, `false` if not.  
 Updates a notification, given its ID.
 ### addon.notifications.clear(stringNotificationId)
-Returns `true` if succeeded, `false` if not.  
+Returns a promise that resolves to `true` if succeeded, `false` if not.  
 Clears a notification, given its ID.
 ### addon.notifications.getAll()
 Returns a promise that resolves to all currently active notifications created by the addon.
