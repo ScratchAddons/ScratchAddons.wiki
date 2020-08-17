@@ -13,6 +13,31 @@ The directory where the addon resides.
 Returns either `chrome` or `firefox`, depending on the browser Scratch Addons is running at.
 
 
+# addon.settings
+**Available in persistent scripts.**  
+**Available in userscripts.**
+
+Allows addons to change their behavior according to user-specified addon settings.  
+This API is available even if an addon doesn't specify `options` in its manifest, however all calls to `get()` will fail.
+
+## Methods
+### addon.settings.get(optionIdString)
+Returns the user-specified value for that option, or the default specified in the addon manifest if the user didn't specify a value by themselves.  
+Throws if the specified option ID wasn't declared inside `addon.json`.
+
+## Events
+### change
+Fires when any of the addon's settings have changed. This is a good time to restart your addon, refresh the page, recalculate settings, etc.
+#### Example:
+```js
+addon.settings.addEventListener("change", function() {
+  console.log("Settings changed!");
+  if(addon.settings.get("removeIdeasBtn") === true && tipsButtonShown === false) showTipsButton();
+  else if(addon.settings.get("removeIdeasBtn") === false && tipsButtonShown === true) hideTipsButton();
+});
+```
+
+
 # addon.auth
 **Available in persistent scripts.**  
 **Available in userscripts.**
@@ -70,6 +95,18 @@ const res = await addon.fetch(`https://api.scratch.mit.edu/users/${addon.auth.us
 const messages = await res.json();
 console.log(messages[0]);
 ```
+
+
+# addon.tab
+**NOT available in persistent scripts.**  
+**Available in userscripts.**  
+
+Allows addon userscripts to get information about the tab they're currently running on.
+
+## Getters
+### addon.tab.clientVersion
+Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows you to change your behavior depending on the version of the current page.  
+Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `null`.
 
 
 # addon.browserTabs
