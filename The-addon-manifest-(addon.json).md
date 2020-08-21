@@ -11,14 +11,14 @@ The name of the addon. Don't make it too long.
 The description of the addons. Any credits and attributions also belong here.
 
 ## tags (array)
-Tags which be used for filtering and badges on the Scratch Addons settings page.  
-Possible items: `"community"`, `"editor"`, `"forums"`, `"beta"`, `"recommended"`
+Tags which are used for filtering and badges on the Scratch Addons settings page.  
+Possible items: `"community"`, `"editor"`, `"forums"`, `"beta"`, `"recommended"`, `"theme"`
 
 
 # Request permissions (optional)
 
 You can specify permissions by providing a `permissions` array.  
-Possible items: `"notifications"`, `"badge"`.  
+Possible items: `"notifications"`, `"badge"`  
 
 
 # Declare persistent scripts (optional)
@@ -36,6 +36,25 @@ Each object must specify the url to the userscript through the `"url"` property,
 "userscripts": [
   {
     "url": "userscript.js",
+    "matches": ["https://scratch.mit.edu/*"]
+  },
+  {
+    "url": "second_userscript.js",
+    "matches": ["https://scratch.mit.edu/", "https://scratch.mit.edu/users/*"]
+  },
+]
+```
+
+
+# Declare userstyles (optional)
+
+Similarly to userscripts, you can specify a `"userstyles"` array.  
+Each object must specify the url to the stylesheet through the `"url"` property, and provide an array of URL matches.  
+### Example:
+```json
+"userstyles": [
+  {
+    "url": "styles.css",
     "matches": ["https://scratch.mit.edu/*"]
   },
   {
