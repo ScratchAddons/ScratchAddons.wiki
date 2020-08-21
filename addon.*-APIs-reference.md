@@ -108,6 +108,11 @@ Allows addon userscripts to get information about the tab they're currently runn
 Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows you to change your behavior depending on the version of the current page.  
 Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `null`.
 
+## Functions
+### addon.tab.getScratchVM()
+Returns a promise that resolves to the VM object, if found. If not found, it is forever pending.  
+Only available inside `https://scratch.mit.edu/projects/*`, otherwise it may throw.
+
 
 # addon.browserTabs
 **Available in persistent scripts.**  
