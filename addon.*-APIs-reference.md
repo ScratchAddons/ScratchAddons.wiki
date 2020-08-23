@@ -113,7 +113,10 @@ Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `n
 ### addon.tab.getScratchVM()
 Returns a promise that resolves to the VM object, if found. If not found, it is forever pending.  
 Only available inside `https://scratch.mit.edu/projects/*`, otherwise it may throw.
-
+### addon.tab.waitForElement(selector)
+Returns a promise that resolves to `undefined` when an element with that selector is found.  
+If the element already exists, it automatically resolves.  
+Takes the same argument as `document.querySelector`.
 
 # addon.browserTabs
 **Available in persistent scripts.**  
