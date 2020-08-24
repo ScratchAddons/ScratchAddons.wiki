@@ -75,7 +75,7 @@ Specify an `options` property and provide an array of option objects.
 ### Option object properties (all required)
 `"name"`: the user visible text for the option.   
 `"id"`: an identifier to get the user specified value from your code.  
-`"type"`: either `"boolean"` (a checkmark) or `"positive_integer"` (an input box that only allows positive numbers).  
+`"type"`: either `"boolean"` (a checkbox) or `"positive_integer"` (an input box that only allows positive numbers).  
 `"default"`: the default value for the option. A boolean or a number, depending on the specified type.
 ### Example:
 ```json
