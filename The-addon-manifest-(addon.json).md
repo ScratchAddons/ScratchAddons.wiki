@@ -5,10 +5,12 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 # Required properties
 
 ## name (string)
-The name of the addon. Don't make it too long.
+The name of the addon. Don't make it too long.  
+Try to make a descriptive name, avoid words like "Scratch", "tool", "feature".
 
 ## description (string)
-The description of the addons. Any credits and attributions also belong here.
+The description of the addons. Any credits and attributions also belong here.  
+For consistency, descriptions **must** end with a dot. Attributions or credits belong to the end of the description, in this format: `By [username].`
 
 ## tags (array)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
@@ -66,7 +68,7 @@ Each object must specify the url to the stylesheet through the `"url"` property,
 ```
 
 
-# Declare options (optional)
+# Declare options/settings (optional)
 
 Options allow the addon's users to specify settings in Scratch Addons' settings panel. Inside your persistent scripts and userscripts, you can then access those settings with the `addon.settings` API.  
 Specify an `options` property and provide an array of option objects.
@@ -97,4 +99,4 @@ Specify an `options` property and provide an array of option objects.
 # Specify if the addon should be enabled by default (optional)
 
 You can provide the `"enabled_by_default"` property and set it to `true`. Its default value is `false`.  
-Keep in mind, not all addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
+Keep in mind, few addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
