@@ -12,8 +12,9 @@ The description of the addons. Any credits and attributions also belong here.
 
 ## tags (array)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
-Possible items: `"community"`, `"editor"`, `"forums"`, `"beta"`, `"recommended"`, `"theme"`
-
+One of these is **required**:  `"community"`, `"editor"`.  
+If it's a theme, add `"theme"`.  
+More possible values as of August 24th: `"beta"`, `"recommended"`.
 
 # Request permissions (optional)
 
