@@ -53,8 +53,6 @@ Returns the username of the currently logged in user.
 Returns the user ID of the currently logged in user.
 ### addon.auth.xToken (string)
 Returns the value of the `X-Token` header used in the Scratch REST API.
-### addon.auth.sessionId (string)
-Returns the value of the `scratchsessionsid` cookie.
 ### addon.auth.csrfToken (string)
 Returns the value of the `scratchcsrftoken` cookie.
 
