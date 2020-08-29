@@ -85,7 +85,7 @@ Returns a promise that resolves to an integer, or `null`.
 `addon.fetch` is a built-in function similar to the native browser API `globalThis.fetch`.  
 It works identically except when sending a request. `addon.fetch` automatically sends any required authentication headers Scratch might look for.  
 By using this API, you do not have to worry about CSRF token, the X-Token, etc.  
-**`addon.fetch` must only be used for requests to `api.scratch.mit.edu`, `scratch.mit.edu` or sites that accept CORS requests from any origin; don't try to use it with any other origins, subdomains or sites which don't accept CORS requests from any origin.**
+**`addon.fetch` must only be used for requests to `api.scratch.mit.edu` or `scratch.mit.edu`; don't try to use it with any other origins or subdomains. For those, use the native browser's `fetch()` function (without `addon.` before it).**
 
 #### Example:
 ```js
