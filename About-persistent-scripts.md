@@ -48,6 +48,9 @@ function sayHello() {
 }
 ```
 
+## [`addon.*` APIs](addon.*-APIs-reference)
+You can access most `addon.*` APIs from persistent scripts. For more information, check the documentation.
+
 ## Technical aspects of persistent scripts
 Technically speaking, each persistent script is a JavaScript module that exports a function.  
 This means that persistent scripts of the same addon DO NOT share variables and functions! If you want to do that, you should use the `global` object (more info below).
