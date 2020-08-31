@@ -105,6 +105,9 @@ console.log(messages[0]);
 
 Allows addon userscripts to get information about the tab they're currently running on.
 
+## Sub-APIs
+### [addon.tab.traps](addon.tab.traps)
+
 ## Getters
 ### addon.tab.clientVersion
 Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows you to change your behavior depending on the version of the current page.  
