@@ -83,9 +83,9 @@ export default async function ({ addon, global, console, setTimeout, setInterval
 ```
 - `console`: this is a wrapper that allows you to see what addon triggered the log you're seeing easily.
 
-## Debugging persistent scripts
+## Debugging userscripts
 **Make sure to refresh Scratch Addons from `chrome://extensions` after doing any changes to your addon.**  
-To debug persistent scripts, first of all make sure your addon is enabled.  
+To debug userscripts, first of all make sure your addon is enabled.  
 Then, go to a URL where you specified your userscript should run.  
 Open the console by pressing Ctrl+Shift+J.  
 You should see console logs by addons, including yours. If you're a devtools pro, you won't have any trouble setting breakpoints in your code.  
