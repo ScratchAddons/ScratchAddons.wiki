@@ -44,7 +44,7 @@ Each object must specify the url to the userscript through the `"url"` property,
   {
     "url": "second_userscript.js",
     "matches": ["https://scratch.mit.edu/", "https://scratch.mit.edu/users/*"]
-  },
+  }
 ]
 ```
 
