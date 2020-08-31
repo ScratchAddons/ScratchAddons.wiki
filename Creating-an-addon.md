@@ -1,5 +1,3 @@
-August 27 note: **THIS PAGE IS NOT FINISHED!!**
-
 Required software: text editor, Chrome.  
 If possible, disable the Scratch Addons extension you downloaded from the store before proceeding to avoid issues.
 
@@ -58,12 +56,15 @@ Here comes the fun part: create your own JS or CSS files!
 Protip: after making any change to your addon, make sure to refresh the Scratch Addons extension like you did in step 8.  
   
 Depending on what you want your addon to do, you should now check these wiki pages:
-- [TODO] Persistent scripts
-- [TODO] Userscripts
-- [TODO] Userstyles
+- [Persistent scripts](About-persistent-scripts)
+- [Userscripts](About-userscripts)
+- [Userstyles](About-userstyles)
 
 ## Step 10: Make your addon customizable
-[TODO] Talk about addon settings.
+If you want, you can make your addon customizable!  
+Users of your addon will be able to toggle options, enter numbers, and more!  
+To get started, see [how to declare options in the addon manifest](The-addon-manifest-(addon.json)#declare-optionssettings-optional).  
+Then, head to the [addon.settings documentation](The-addon-manifest-(addon.json)#declare-optionssettings-optional) to learn how to access user choices from userscripts and persistent scripts.
 
 ## Step 11: Before publishing your addon
 Now that your addon works, let's make sure we can add it to the addon library.  
