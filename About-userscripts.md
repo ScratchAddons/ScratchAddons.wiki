@@ -64,7 +64,7 @@ You can access some `addon.*` APIs from userscripts. For more information, check
 
 ## Technical aspects of userscripts
 Userscripts run after the Scratch page has fully loaded - in other words, they run in `defer` mode.
-Technically speaking, each userscript is a JavaScript module that exports a function.  
+Technically speaking, each userscript is a JavaScript module that exports a function. JavaScript modules always run on "strict mode".  
 This means that userscripts of the same addon DO NOT share variables and functions! If you want to do that, you should use the `global` object (more info below).
 Scratch Addons then calls that function modules exported, giving it access to the `addon.*` APIs, as well as special wrappers:  
 - `addon`: gives userscripts access to the [`addon.*` APIs](addon.*-APIs-reference).
