@@ -106,6 +106,9 @@ Allows addon userscripts to get information about the tab they're currently runn
 ### addon.tab.clientVersion
 Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows you to change your behavior depending on the version of the current page.  
 Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `null`.
+### addon.tab.editorMode
+If the tab is a project, it returns the viewing mode of the project: `"editor"`, `"fullscreen"` or `"embed"`.  
+If not in a project, it will return an empty string: `""`
 
 ## Functions
 ### addon.tab.getScratchVM()
