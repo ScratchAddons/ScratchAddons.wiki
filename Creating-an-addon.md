@@ -64,7 +64,7 @@ Depending on what you want your addon to do, you should now check these wiki pag
 If you want, you can make your addon customizable!  
 Users of your addon will be able to toggle options, enter numbers, and more!  
 To get started, see [how to declare options in the addon manifest](The-addon-manifest-(addon.json)#declare-optionssettings-optional).  
-Then, head to the [addon.settings documentation](The-addon-manifest-(addon.json)#declare-optionssettings-optional) to learn how to access user choices from userscripts and persistent scripts.
+Then, head to the [addon.settings documentation](addon.*-APIs-reference#addonsettings) to learn how to access user choices from userscripts and persistent scripts.
 
 ## Step 11: Before publishing your addon
 Now that your addon works, let's make sure we can add it to the addon library.  
