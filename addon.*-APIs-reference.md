@@ -107,10 +107,11 @@ Allows addon userscripts to get information about the tab they're currently runn
 
 ## Sub-APIs
 ### [addon.tab.traps](addon.tab.traps)
+Allows addons to get direct references to objects, which are particularly useful for enhancing the editor, like the Scratch VM, Thread objects, or Redux state on scratch-www pages.
 
 ## Getters
 ### addon.tab.clientVersion
-Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows you to change your behavior depending on the version of the current page.  
+Currently, the Scratch community website has 2 working clients used throughout the site, one React based and another jQuery based. This getter allows addons to change your behavior depending on the version of the current page.  
 Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `null`.
 ### addon.tab.editorMode
 If the tab is a project, it returns the viewing mode of the project: `"editor"`, `"fullscreen"` or `"embed"`.  
@@ -182,6 +183,7 @@ Registering this event on Firefox won't throw.
 
 
 # addon.badge
+### Keep in mind: as of August 31st, only one addon can use the badge API, currently `msg-count-badge`
 **Available in persistent scripts.**  
 **NOT available in userscripts.**  
 **Required permissions: `badge`**  
@@ -190,10 +192,10 @@ Allows addons to display a badge, a bit of text that is layered over the extensi
 
 ## Getters & setters
 ### addon.badge.text
-Allows you to set the text on the badge.  
+Allows addons to set the text on the badge.  
 Accepts numbers, which are automatically converted to strings.  
 `null` and `0` are considered as empty strings.  
 If the badge is set to an empty string, it won't be displayed.
 ### addon.badge.color
-Allows you to set the color of the badge.
+Allows addons to set the color of the badge.
 Accepts any CSS supported color.
