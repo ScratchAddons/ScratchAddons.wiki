@@ -21,7 +21,7 @@ Example manifest:
     {
       "url": "second_userscript.js",
       "matches": ["https://scratch.mit.edu/projects/*", "https://scratch.mit.edu/users/*"]
-    },
+    }
   ]
   "tags": ["community"],
   "enabled_by_default": false
