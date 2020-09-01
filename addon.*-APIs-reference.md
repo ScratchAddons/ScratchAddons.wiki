@@ -115,7 +115,7 @@ Currently, the Scratch community website has 2 working clients used throughout t
 Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `null`.
 ### addon.tab.editorMode
 If the tab is a project, it returns the viewing mode of the project: `"editor"`, `"fullscreen"` or `"embed"`.  
-If not in a project, it will return an empty string: `""`
+If not in a project, it will return `null`.
 
 ## Functions
 ### addon.tab.getScratchVM()
@@ -125,6 +125,10 @@ Only available inside `https://scratch.mit.edu/projects/*`, otherwise it may thr
 Returns a promise that resolves to `undefined` when an element with that selector is found.  
 If the element already exists, it automatically resolves.  
 Takes the same argument as `document.querySelector`.
+
+## Events
+### fakestatechanged
+Dispatched when a fake state is changed. Read [Fake redux state](Fake redux state) for details.
 
 # addon.browserTabs
 **Available in persistent scripts.**  
