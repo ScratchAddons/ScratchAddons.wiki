@@ -39,7 +39,7 @@ export default async function ({ addon, global, console }) {
 If you want to write your own functions to have cleaner code, you should include them inside the main function:  
 **This will work:**
 ```js
-export default async function ({ addon, global, console, setTimeout, setInterval, clearTimeout, clearInterval }) {
+export default async function ({ addon, global, console }) {
   // This works!
   sayHello();
   function sayHello() {
@@ -49,7 +49,7 @@ export default async function ({ addon, global, console, setTimeout, setInterval
 ```
 **This will NOT work:**
 ```js
-export default async function ({ addon, global, console, setTimeout, setInterval, clearTimeout, clearInterval }) {
+export default async function ({ addon, global, console }) {
   // This WON'T work!
   sayHello();
 }
@@ -71,12 +71,12 @@ Scratch Addons then calls that function modules exported, giving it access to th
 - `global`: this is a shared object between all userscripts of the same addon. **Example usage:**
 ```js
 // userscript-1.js
-export default async function ({ addon, global, console, setTimeout, setInterval, clearTimeout, clearInterval }) {
+export default async function ({ addon, global, console }) {
   global.sayHello = () => console.log("Hello, " + addon.auth.username);
 }
 
 // userscript-2.js
-export default async function ({ addon, global, console, setTimeout, setInterval, clearTimeout, clearInterval }) {
+export default async function ({ addon, global, console }) {
   global.sayHello();
   // This works, as long as in the addon manifest, userscript-1.js is before userscript-2.js in the userscripts array.
 }
