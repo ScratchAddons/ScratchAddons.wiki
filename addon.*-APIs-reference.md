@@ -128,7 +128,7 @@ Takes the same argument as `document.querySelector`.
 
 ## Events
 ### fakestatechanged
-Dispatched when a fake state is changed. Read [Fake redux state](Fake redux state) for details.
+Dispatched when a fake state is changed. Read [Fake redux state](Fake-redux-state) for details.
 
 # addon.browserTabs
 **Available in persistent scripts.**  
