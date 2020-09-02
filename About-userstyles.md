@@ -3,7 +3,7 @@ Userstyles allows you to inject CSS on the Scratch website - useful to make the 
 
 ## How do I add a userstyle?
 **Make sure to refresh Scratch Addons from `chrome://extensions` after doing any changes to your addon.**  
-Go to the manifest of your addon (addon.json) and add a property called `userstyles"`.  
+Go to the manifest of your addon (addon.json) and add a property called `"userstyles"`.  
 This property must be an array.  
 Each item of the array must have the following properties: `"url"` and `"matches"`.  
 `"url"` must be a relative URL to a CSS file.  
