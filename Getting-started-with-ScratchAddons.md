@@ -9,4 +9,12 @@ So, you found this repository on GitHub and are super excited about it but you d
 
 ![Screenshot 2020-09-04 at 6 43 57 PM](https://user-images.githubusercontent.com/61319150/92291570-f0e65a00-eede-11ea-80ee-f32e340327d9.png)
 
+3: Once you have downloaded the zip file extract it to a new folder. Then go to your [Chrome browser extension settings](chrome://extensions) Once you're there click the toggle next to 'Developer mode' this turns on developer mode and allows you to install the addon from a file, instead of from the chrome webstore:
 
+![image](https://user-images.githubusercontent.com/61319150/92291715-8550bc80-eedf-11ea-9ec1-6628c5b3fbc2.png)
+
+4: Once it's on you should see "Load unpacked". This will allow you to select a folder to upload.
+
+![image](https://user-images.githubusercontent.com/61319150/92291792-d3fe5680-eedf-11ea-9d62-8e02b262f575.png)
+
+5: Select the folder with the files from the zip file and the addon is now installed! 
