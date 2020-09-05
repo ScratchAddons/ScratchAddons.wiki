@@ -1,7 +1,7 @@
-**Get started:**
+**Get started:**  
 [Install the extension](Getting-started-with-ScratchAddons)  
-[Addon basics](Addon-basics)
-[Create an addon](creating-an-addon)
+[Addon basics](Addon-basics)  
+[Create an addon](creating-an-addon)  
 
 **Documentation:**  
 [addon.* APIs](addon.*-APIs-reference)  
