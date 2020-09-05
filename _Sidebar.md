@@ -1,5 +1,5 @@
 **Documentation:**  
 [addon.* APIs](addon.*-APIs-reference)  
 [addon.tab.traps](addon.tab.traps)  
-[Fake-redux-state](Fake Redux State)  
+[Fake Redux state](Fak-redux-state)  
 [Redux](Redux)
