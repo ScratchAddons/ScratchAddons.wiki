@@ -95,6 +95,19 @@ Specify an `options` property and provide an array of option objects.
   ],
 ```
 
+# Credits (optional)
+
+You can provide a `credits` array of objects. This attribution is shown in the extension settings.  
+These objects must have a `"name"` attribute set to a string, and they can have a `"link"` attribute with a URL value.  
+Example:  
+```json
+"credits": [
+  {
+    "name": "Maximouse",
+    "link": "https://github.com/mxmou/customize-scratch#watch-youtube-videos-on-scratch-in-full-screen"
+  }
+]
+```
 
 # Specify if the addon should be enabled by default (optional)
 
