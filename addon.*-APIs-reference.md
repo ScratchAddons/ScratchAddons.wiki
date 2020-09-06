@@ -126,7 +126,7 @@ If not in a project, it will return `null`.
 Returns a promise that resolves to the VM object, if found. If not found, it is forever pending.  
 Only available inside `https://scratch.mit.edu/projects/*`, otherwise it may throw.
 ### addon.tab.waitForElement(selector)
-Returns a promise that resolves to `undefined` when an element matching that selector is found.  
+Returns a promise that resolves to the found element when an element matching that selector is found.  
 If the element already exists, it automatically resolves.  
 Takes the same argument as `document.querySelector`.
 
