@@ -11,10 +11,10 @@ Allows users to customize their experience on the Scratch website (scratch.mit.e
 | storage                     | Used to store extension settings.                                                                                                     |
 
 ### Optional Permissions
-| Optional Permissions | Justification |
+| Optional Permission | Justification |
 | -------------------- | ------------- |
-| clipboardWrite | To copy canvas images to clipboard |
-| notifications | To notify users about new comments, etc |
+| clipboardWrite | To copy canvas images to the clipboard. |
+| notifications | To notify users about new Scratch messages. |
 
 ## Are you using remote code?
 No, I am not using remote code
