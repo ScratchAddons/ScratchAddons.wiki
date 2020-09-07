@@ -10,5 +10,11 @@ Allows users to customize their experience on the Scratch website (scratch.mit.e
 | webRequestBlocking          | Necessary in order to add, edit and remove headers before they are sent (see webRequest).                                                                                                                 |
 | storage                     | Used to store extension settings.                                                                                                     |
 
-#### Are you using remote code?
+### Optional Permissions
+| Optional Permissions | Justification |
+| -------------------- | ------------- |
+| clipboardWrite | To copy canvas images to clipboard |
+| notifications | To notify users about new comments, etc |
+
+## Are you using remote code?
 No, I am not using remote code
