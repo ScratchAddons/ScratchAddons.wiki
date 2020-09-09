@@ -67,6 +67,30 @@ Each object must specify the url to the stylesheet through the `"url"` property,
 ]
 ```
 
+## Userscripts and userstyles: `setting_match`
+You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.  
+Example:  
+```json
+"userstyles": [
+  {
+    "url": "dark-editor.css",
+    "matches": ["https://scratch.mit.edu/projects/*"],
+    "setting_match": {
+      "setting_id": "selectedMode",
+      "setting_value": "Dark editor"
+    }
+  },
+  {
+    "url": "3dark.css",
+    "matches": ["https://scratch.mit.edu/projects/*"],
+    "setting_match": {
+      "setting_id": "use3Dark",
+      "setting_value": true
+    }
+  }
+]
+```
+
 
 # Declare options/settings (optional)
 
@@ -75,8 +99,10 @@ Specify an `options` property and provide an array of option objects.
 ### Option object properties (all required)
 `"name"`: the user visible text for the option.   
 `"id"`: an identifier to get the user specified value from your code.  
-`"type"`: either `"boolean"` (a checkbox) or `"positive_integer"` (an input box that only allows 0, and above).  
-`"default"`: the default value for the option. A boolean or a number, depending on the specified type.
+`"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0, and above), `"string"` (up to 100 chars) 
+or `"select"` (see `"potential_values"`).  
+`"default"`: the default value for the option. A boolean, string or number, depending on the specified type.  
+`"potential_values"`: for `"select"` type only. Array of strings.
 ### Example:
 ```json
 "options": [
