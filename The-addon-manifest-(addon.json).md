@@ -9,8 +9,8 @@ The name of the addon. Don't make it too long.
 Try to make a descriptive name, avoid words like "Scratch", "tool", "feature".
 
 ## description (string)
-The description of the addons. Any credits and attributions also belong here.  
-For consistency, descriptions **must** end with a dot. Attributions or credits belong to the end of the description, in this format: `By [username].`
+The description of the addons.
+For consistency, descriptions **must** end with a dot.
 
 ## tags (array)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
