@@ -21,7 +21,7 @@ More possible values as of August 24th: `"beta"`, `"recommended"`.
 # Request permissions (optional)
 
 You can specify permissions by providing a `permissions` array.  
-Possible items: `"notifications"`, `"badge"`  
+Possible items: `"notifications"`, `"badge"`, `"clipboardWrite"`.  
 
 
 # Declare persistent scripts (optional)
