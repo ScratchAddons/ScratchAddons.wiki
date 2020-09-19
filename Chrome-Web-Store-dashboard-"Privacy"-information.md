@@ -1,5 +1,5 @@
 ## Single purpose
-Allows users to customize their experience on the Scratch website (scratch.mit.edu) by providing previously unavailable features, settings and themes. Many provided features make use of the "Scratch API" (api.scratch.mit.edu).
+Allows users to customize their experience on the Scratch website (scratch.mit.edu) by providing previously unavailable features - including many related to reading and replying of Scratch messages/notifications. Most provided features make use of the "Scratch API" (api.scratch.mit.edu).
 
 ## Permission justification
 | Permission                  | Justification                                                                                                                         |
