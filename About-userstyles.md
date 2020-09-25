@@ -15,11 +15,11 @@ Example manifest:
   "description": "Provides easy reading and replying to your Scratch messages.",
   "userstyles": [
     {
-      "url": "userstyle.js",
+      "url": "userstyle.css",
       "matches": ["https://scratch.mit.edu/*"]
     },
     {
-      "url": "second_userstyles.js",
+      "url": "second_userstyles.css",
       "matches": ["https://scratch.mit.edu/projects/*", "https://scratch.mit.edu/users/*"]
     }
   ],
