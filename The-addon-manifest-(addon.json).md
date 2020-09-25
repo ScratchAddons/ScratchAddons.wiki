@@ -61,7 +61,7 @@ Each object must specify the url to the stylesheet through the `"url"` property,
     "matches": ["https://scratch.mit.edu/*"]
   },
   {
-    "url": "second_userscript.js",
+    "url": "second_userstyle.css",
     "matches": ["https://scratch.mit.edu/", "https://scratch.mit.edu/users/*"]
   },
 ]
