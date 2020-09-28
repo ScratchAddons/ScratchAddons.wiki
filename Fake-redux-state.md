@@ -1,7 +1,7 @@
 Fake redux state is a way to get information stored in Redux. This shares some behavior with "Once" [trap](addon.tab.traps), but not quite the same. It is only available in userscripts. Fake redux state is read-only; you cannot modify them.
 
 # Example
-[move-your-cat](https://github.com/ScratchAddons/ScratchAddons/blob/master/addons/move-your-cat/userscript.js) addon uses `fakestatechanged` event to listen to changes to locale setting.
+[move-your-cat](https://github.com/ScratchAddons/ScratchAddons/tree/b2cc9313c1b1a931ed093aad80ac3c39391e4084/addons/move-your-cat) addon uses `fakestatechanged` event to listen to changes to locale setting.
 
 # Difference between Once trap and Fake redux state
 State stored by fake redux state is accessible by `addon.tab.traps.onceValues` just like other Once traps. However, there are some difference between those:
