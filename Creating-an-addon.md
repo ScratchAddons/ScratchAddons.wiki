@@ -32,7 +32,6 @@ This is a base you can use to start coding, make sure to change it in the future
 {
   "name": "Aaaaaaaaaa my addon",
   "description": "Hello world!",
-  "persistent_scripts": [],
   "tags": ["community"],
   "enabled_by_default": true
 }
