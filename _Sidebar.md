@@ -1,5 +1,5 @@
 **Get started:**  
-[Install the extension](Install-locally)  
+[Install the extension](Load-locally)  
 [Addon basics](Addon-basics)  
 [Create an addon](creating-an-addon)  
 
