@@ -1,4 +1,4 @@
-1. Go to the [ScratchAddons](github.com/scratchaddons/scratchaddons) github repo and find the download code button:
+1. Go to the [Scratch Addons](github.com/scratchaddons/scratchaddons) github repo and find the download code button:
 
 ![Screenshot 2020-09-04 at 6 41 12 PM](https://user-images.githubusercontent.com/61319150/92291572-f17ef080-eede-11ea-85e8-fda961a56074.png)
 
@@ -17,18 +17,18 @@
 5: Select the folder with the files from the zip file and the addon is now installed! 
 
 ## Getting started
-To get started with ScratchAddons you need to access the settings page of the addon to see the functions of it.
+To get started with Scratch Addons you need to access the settings page of the addon to see the functions of it.
 1: First click on the extensions icon at the top right of Chrome:
 
 ![image](https://user-images.githubusercontent.com/61319150/92291852-263f7780-eee0-11ea-844b-56bc41b28361.png)
 
-2: Now locate ScratchAddons in that list and click the 3 dots next to it:
+2: Now locate Scratch Addons in that list and click the 3 dots next to it:
 
 ![image](https://user-images.githubusercontent.com/61319150/92291913-6e5e9a00-eee0-11ea-8665-42a0975a6380.png)
 ![image](https://user-images.githubusercontent.com/61319150/92291930-7cacb600-eee0-11ea-9eda-be2bfac3f369.png)
 
-3: Now click options and you will be taken to the settings page of ScratchAddons: 
+3: Now click options and you will be taken to the settings page of Scratch Addons: 
 
 ![image](https://user-images.githubusercontent.com/61319150/92291987-b1207200-eee0-11ea-8de4-923664f1914c.png)
 
-4: Feel free to look through the addons and turn on/off whatever you want! Enjoy ScratchAddons!
+4: Feel free to look through the addons and turn on/off whatever you want! Enjoy Scratch Addons!
