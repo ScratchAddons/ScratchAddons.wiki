@@ -122,17 +122,10 @@ If the tab is a project, it returns the viewing mode of the project: `"editor"`,
 If not in a project, it will return `null`.
 
 ## Functions
-### addon.tab.getScratchVM()
-Returns a promise that resolves to the VM object, if found. If not found, it is forever pending.  
-Only available inside `https://scratch.mit.edu/projects/*`, otherwise it may throw.
 ### addon.tab.waitForElement(selector)
 Returns a promise that resolves to the found element when an element matching that selector is found.  
 If the element already exists, it automatically resolves.  
 Takes the same argument as `document.querySelector`.
-
-## Events
-### fakestatechanged
-Dispatched when a fake state is changed. Read [Fake redux state](Fake-redux-state) for details.
 
 # addon.notifications
 **Available in persistent scripts.**  
