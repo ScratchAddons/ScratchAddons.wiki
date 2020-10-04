@@ -99,8 +99,7 @@ Specify an `options` property and provide an array of option objects.
 ### Option object properties (all required)
 `"name"`: the user visible text for the option.   
 `"id"`: an identifier to get the user specified value from your code.  
-`"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0, and above), `"string"` (up to 100 chars) 
-or `"select"` (see `"potential_values"`).  
+`"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0 and above), `"string"` (up to 100 chars),`"color"` (a browser color input that returns a hex code)  or `"select"` (see `"potential_values"`).  
 `"default"`: the default value for the option. A boolean, string or number, depending on the specified type.  
 `"potential_values"`: for `"select"` type only. Array of strings.
 ### Example:
