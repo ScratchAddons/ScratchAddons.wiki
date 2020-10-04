@@ -41,7 +41,7 @@ Use `addon.tab.traps.onceValues`; e.g. `addon.tab.traps.fakeWWWState.messageCoun
 # fakestatechanged event
 `fakestatechanged` event is dispatched when the fake state may be changed. **Note that this does not guarantee that it's actually changed, so make sure to check `e.prev !== e.next`.**
 
-`fakestatechanged` is an event of `addon.tab`, so you listen to it like `addon.tab.addEventListener("fakestatechanged", e => {})`
+`fakestatechanged` is an event of `addon.tab.traps`, so you listen to it like `addon.tab.traps.addEventListener("fakestatechanged", e => {})`
 
 The callback can accept one argument, which is CustomEvent with following attributes:
 - `reducerOrigin`: where the reducer came from, e.g. `gui`/`www`
