@@ -2,9 +2,9 @@ Addons are located inside the `addons` folder. Each addon is inside its own fold
 In order to tell the addon loader how the addon plans to work, addons use a standard `addon.json` file located at the root of the addon's folder.  
 
 ### Table of contents
-- [`name` (string)](#name-string)
-- [`description` (string)](#description-string)
-- [`tags` (array)](#tags-array)
+- [`name` (string, required)](#name-string-required)
+- [`description` (string, required)](#description-string-required)
+- [`tags` (array, required)](#tags-array-required)
 - [`permissions` (array)](#permissions-array)
 - [`persistent_scripts` (array)](#persistent_scripts-array)
 - [`userscripts` (array)](#userscripts-array)
@@ -18,15 +18,15 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`warning` (string)](#warning-string)
 - [`traps` (boolean)](#traps-boolean)
 
-## `name` (string)
+## `name` (string, required)
 The name of the addon. Don't make it too long.  
 Try to make a descriptive name, avoid words like "Scratch", "tool", "feature".
 
-## `description` (string)
+## `description` (string, required)
 The description of the addons.
 For consistency, descriptions **must** end with a dot.
 
-## `tags` (array)
+## `tags` (array, required)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
 One of these is **required**:  `community`, `editor`, `theme`, `beta`, `recommended`.  
 
