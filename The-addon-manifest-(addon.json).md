@@ -2,7 +2,7 @@ Addons are located inside the `addons` folder. Each addon is inside its own fold
 In order to tell the addon loader how the addon plans to work, addons use a standard `addon.json` file located at the root of the addon's folder.  
 
 ### Table of contents
-- [`name`](#name)
+- [`name` (string)](#name-string)
 - [`description` (string)](#description-string)
 - [`tags` (array)](#tags-array)
 - [`permissions` (array)](#permissions-array)
@@ -18,7 +18,7 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`warning` (string)](#warning-string)
 - [`traps` (boolean)](#traps-boolean)
 
-## `name`
+## `name` (string)
 The name of the addon. Don't make it too long.  
 Try to make a descriptive name, avoid words like "Scratch", "tool", "feature".
 
