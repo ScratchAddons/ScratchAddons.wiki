@@ -1,40 +1,46 @@
 Addons are located inside the `addons` folder. Each addon is inside its own folder as well.
 In order to tell the addon loader how the addon plans to work, addons use a standard `addon.json` file located at the root of the addon's folder.  
 
+### Table of contents
+- [`name`](#name)
+- [`description` (string)](#description-string)
+- [`tags` (array)](#tags-array)
+- [`permissions` (array)](#permissions-array)
+- [`persistent_scripts` (array)](#persistent_scripts-array)
+- [`userscripts` (array)](#userscripts-array)
+	- [`setting_match` (object)](#setting_match-object)
+- [`userstyles` (array)](#userstyles-array)
+	- [`setting_match` (object)](#setting_match-object-1)
+- [`options` (object)](#options-object)
+- [`credits` (object)](#credits-object)
+- [`enabled_by_default` (boolean)](#enabled_by_default-boolean)
+- [`runAtComplete` (boolean)](#runatcomplete-boolean)
+- [`warning` (string)](#warning-string)
+- [`traps` (boolean)](#traps-boolean)
 
-# Required properties
-
-## name (string)
+## `name`
 The name of the addon. Don't make it too long.  
 Try to make a descriptive name, avoid words like "Scratch", "tool", "feature".
 
-## description (string)
+## `description` (string)
 The description of the addons.
 For consistency, descriptions **must** end with a dot.
 
-## tags (array)
+## `tags` (array)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
-One of these is **required**:  `"community"`, `"editor"`.  
-If it's a theme, add `"theme"`.  
-More possible values as of August 24th: `"beta"`, `"recommended"`.
+One of these is **required**:  `community`, `editor`, `theme`, `beta`, `recommended`.  
 
-# Request permissions (optional)
-
+## `permissions` (array)
 You can specify permissions by providing a `permissions` array.  
 Possible items: `"notifications"`, `"badge"`, `"clipboardWrite"`.  
 
-
-# Declare persistent scripts (optional)
-
+## `persistent_scripts` (array)
 You can add persistent scripts by providing a `persistent_scripts` array conformed of JS files (e.g. `["example.js"]`).
 
-
-# Declare userscripts (optional)
-
+## `userscripts` (array)
 You can add userscripts by providing a `"userscripts"` array.  
 Unlike persistent scripts, this is an array of objects, not strings.  
 Each object must specify the url to the userscript through the `"url"` property, and provide an array of URL matches.  
-### Example:
 ```json
 "userscripts": [
   {
@@ -48,12 +54,15 @@ Each object must specify the url to the userscript through the `"url"` property,
 ]
 ```
 
+### `setting_match` (object)
+You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.   
+```json
+TBA, see section userstyles.
+```
 
-# Declare userstyles (optional)
-
+## `userstyles` (array)
 Similarly to userscripts, you can specify a `"userstyles"` array.  
-Each object must specify the url to the stylesheet through the `"url"` property, and provide an array of URL matches.  
-### Example:
+Each object must specify the url to the stylesheet through the `"url"` property, and provide an array of URL matches.
 ```json
 "userstyles": [
   {
@@ -66,10 +75,8 @@ Each object must specify the url to the stylesheet through the `"url"` property,
   },
 ]
 ```
-
-## Userscripts and userstyles: `setting_match`
-You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.  
-Example:  
+### `setting_match` (object)
+You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.
 ```json
 "userstyles": [
   {
@@ -91,18 +98,17 @@ Example:
 ]
 ```
 
-
-# Declare options/settings (optional)
-
+## `options` (object)
 Options allow the addon's users to specify settings in Scratch Addons' settings panel. Inside your persistent scripts and userscripts, you can then access those settings with the `addon.settings` API.  
 Specify an `options` property and provide an array of option objects.
-### Option object properties (all required)
-`"name"`: the user visible text for the option.   
-`"id"`: an identifier to get the user specified value from your code.  
-`"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0 and above), `"string"` (up to 100 chars),`"color"` (a browser color input that returns a hex code)  or `"select"` (see `"potential_values"`).  
-`"default"`: the default value for the option. A boolean, string or number, depending on the specified type.  
-`"potential_values"`: for `"select"` type only. Array of strings.
-### Example:
+
+The properties of the object are as follows. All properties are required.
+- `"name"`: the user visible text for the option.   
+- `"id"`: an identifier to get the user specified value from your code.  
+- `"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0 and above), `"string"` (up to 100 chars),`"color"` (a browser color input that returns a hex code)  or `"select"` (see `"potential_values"`).  
+- `"default"`: the default value for the option. A boolean, string or number, depending on the specified type.  
+- `"potential_values"`: for `"select"` type only. Array of strings.
+
 ```json
 "options": [
   {
@@ -120,8 +126,7 @@ Specify an `options` property and provide an array of option objects.
   ],
 ```
 
-# Credits (optional)
-
+## `credits` (object)
 You can provide a `credits` array of objects. This attribution is shown in the extension settings.  
 These objects must have a `"name"` attribute set to a string, and they can have a `"link"` attribute with a URL value.  
 Example:  
@@ -134,7 +139,15 @@ Example:
 ]
 ```
 
-# Specify if the addon should be enabled by default (optional)
-
-You can provide the `"enabled_by_default"` property and set it to `true`. Its default value is `false`.  
+## `enabled_by_default` (boolean)
+You can provide the `enabled_by_default` property and set it to `true` to specify if the addon should be enabled by default. Its default value is `false`.  
 Keep in mind, few addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
+
+## `runAtComplete` (boolean)
+TODO
+
+## `warning` (string)
+TODO
+
+## `traps` (boolean)
+TODO
