@@ -9,7 +9,6 @@ Allows users to customize their experience on the Scratch website (scratch.mit.e
 | webRequest                  | Necessary in order to add an artificial "Referer" header so that requests to the Scratch API from the background page correctly work. |
 | webRequestBlocking          | Necessary in order to add, edit and remove headers before they are sent (see webRequest).                                                                                                                 |
 | storage                     | Used to store extension settings.                                                                                                     |
-| webNavigation               | Used to anticipate a navigation, in order to cache in memory the styles to be injected in the page, and avoid flickering.                                                                                                    
 
 ### Optional Permissions
 | Optional Permission | Justification |
