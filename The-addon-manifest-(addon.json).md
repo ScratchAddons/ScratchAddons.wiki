@@ -7,10 +7,9 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`tags` (array, required)](#tags-array-required)
 - [`permissions` (array)](#permissions-array)
 - [`persistent_scripts` (array)](#persistent_scripts-array)
-- [`userscripts` (array)](#userscripts-array)
+- [`userscripts` and `userstyles` (array)](#userscripts-and-userstyles-array)
 	- [`setting_match` (object)](#setting_match-object)
-- [`userstyles` (array)](#userstyles-array)
-	- [`setting_match` (object)](#setting_match-object-1)
+	- [`runAtComplete` (boolean, userscripts only)](#runatcomplete-boolean-userscripts-only)
 - [`options` (object)](#options-object)
 - [`credits` (object)](#credits-object)
 - [`enabled_by_default` (boolean)](#enabled_by_default-boolean)
@@ -28,7 +27,8 @@ For consistency, descriptions **must** end with a dot.
 
 ## `tags` (array, required)
 Tags which are used for filtering and badges on the Scratch Addons settings page.  
-One of these is **required**:  `community`, `editor`, `theme`, `beta`, `recommended`.  
+One of these is **required**:  `community`, `editor`.  
+Other options are: `theme`, `beta`, `recommended`, `forums`.  
 
 ## `permissions` (array)
 You can specify permissions by providing a `permissions` array.  
@@ -37,10 +37,10 @@ Possible items: `"notifications"`, `"badge"`, `"clipboardWrite"`.
 ## `persistent_scripts` (array)
 You can add persistent scripts by providing a `persistent_scripts` array conformed of JS files (e.g. `["example.js"]`).
 
-## `userscripts` (array)
-You can add userscripts by providing a `"userscripts"` array.  
+## `userscripts` and `userstyles` (array)
+Declaring userscripts and userstyles is very similar.
 Unlike persistent scripts, this is an array of objects, not strings.  
-Each object must specify the url to the userscript through the `"url"` property, and provide an array of URL matches.  
+Each object must specify the url to the userscript/userstyle through the `"url"` property, and provide an array of URL matches. If any of these patterns matches, the userscript/userstyle is injected.
 ```json
 "userscripts": [
   {
@@ -55,48 +55,23 @@ Each object must specify the url to the userscript through the `"url"` property,
 ```
 
 ### `setting_match` (object)
-You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.   
-```json
-TBA, see section userstyles.
-```
-
-## `userstyles` (array)
-Similarly to userscripts, you can specify a `"userstyles"` array.  
-Each object must specify the url to the stylesheet through the `"url"` property, and provide an array of URL matches.
-```json
-"userstyles": [
-  {
-    "url": "styles.css",
-    "matches": ["https://scratch.mit.edu/*"]
-  },
-  {
-    "url": "second_userstyle.css",
-    "matches": ["https://scratch.mit.edu/", "https://scratch.mit.edu/users/*"]
-  },
-]
-```
-### `setting_match` (object)
 You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.
 ```json
 "userstyles": [
   {
-    "url": "dark-editor.css",
-    "matches": ["https://scratch.mit.edu/projects/*"],
+    "url": "signature.css",
+    "matches": ["https://scratch.mit.edu/discuss/topic/*"],
     "setting_match": {
-      "setting_id": "selectedMode",
-      "setting_value": "Dark editor"
-    }
-  },
-  {
-    "url": "3dark.css",
-    "matches": ["https://scratch.mit.edu/projects/*"],
-    "setting_match": {
-      "setting_id": "use3Dark",
+      "setting_id": "signature",
       "setting_value": true
     }
   }
 ]
 ```
+### `runAtComplete` (boolean, userscripts only)
+Specifies whether the userscript should run after the page has loaded (after the window load event). If unspecified, `true` is assumed.  
+If set to `false`, the userscript is only guaranteed to run after the \<head> element of the document has loaded.
+
 
 ## `options` (object)
 Options allow the addon's users to specify settings in Scratch Addons' settings panel. Inside your persistent scripts and userscripts, you can then access those settings with the `addon.settings` API.  
@@ -123,7 +98,7 @@ The properties of the object are as follows. All properties are required.
     "type": "positive_integer",
     "default": 5
   }
-  ],
+]
 ```
 
 ## `credits` (object)
@@ -143,11 +118,8 @@ Example:
 You can provide the `enabled_by_default` property and set it to `true` to specify if the addon should be enabled by default. Its default value is `false`.  
 Keep in mind, few addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
 
-## `runAtComplete` (boolean)
-TODO
-
 ## `warning` (string)
-TODO
+Shows some text in red below your addon's description within Scratch Addons' settings page.
 
 ## `traps` (boolean)
-TODO
+If set to `true`, userscripts for the addon will be able to use `addon.tab.traps`. Default value is `false`.
