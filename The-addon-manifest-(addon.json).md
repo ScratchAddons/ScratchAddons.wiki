@@ -13,7 +13,6 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`options` (object)](#options-object)
 - [`credits` (object)](#credits-object)
 - [`enabled_by_default` (boolean)](#enabled_by_default-boolean)
-- [`runAtComplete` (boolean)](#runatcomplete-boolean)
 - [`warning` (string)](#warning-string)
 - [`traps` (boolean)](#traps-boolean)
 
