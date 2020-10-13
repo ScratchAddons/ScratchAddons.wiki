@@ -122,10 +122,11 @@ If the tab is a project, it returns the viewing mode of the project: `"editor"`,
 If not in a project, it will return `null`.
 
 ## Functions
-### addon.tab.waitForElement(selector)
+### addon.tab.waitForElement(selector, optionalOptionsObject)
 Returns a promise that resolves to the found element when an element matching that selector is found.  
 If the element already exists, it automatically resolves.  
-Takes the same argument as `document.querySelector`.
+Takes the same argument as `document.querySelectorAll`.  
+If the options object includes `{markAsSeen: true}`, the returned element will be marked as seen by the addon, and will be blacklisted for any future calls to `waitForElement()`, no matter the selector or options object given to it. This is useful for cases where you only want to do an operation once per element.
 
 # addon.notifications
 **Available in persistent scripts.**  
