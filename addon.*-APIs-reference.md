@@ -20,7 +20,7 @@ Returns either `chrome` or `firefox`, depending on the browser Scratch Addons is
 Allows addons to change their behavior according to user-specified addon settings.  
 This API is available even if an addon doesn't specify `options` in its manifest, however all calls to `get()` will fail.
 
-## Methods
+## Functions
 ### addon.settings.get(optionIdString)
 Returns the user-specified value for that option, or the default specified in the addon manifest if the user didn't specify a value by themselves.  
 Throws if the specified option ID wasn't declared inside `addon.json`.
@@ -121,12 +121,23 @@ Returns either `"scratch-www"` (React based), `"scratchr2"` (jQuery based) or `n
 If the tab is a project, it returns the viewing mode of the project: `"editor"`, `"fullscreen"` or `"embed"`.  
 If not in a project, it will return `null`.
 
-## Functions
+## Events
 ### addon.tab.waitForElement(selector, optionalOptionsObject)
 Returns a promise that resolves to the found element when an element matching that selector is found.  
 If the element already exists, it automatically resolves.  
 Takes the same argument as `document.querySelectorAll`.  
 If the options object includes `{markAsSeen: true}`, the returned element will be marked as seen by the addon, and will be blacklisted for any future calls to `waitForElement()`, no matter the selector or options object given to it. This is useful for cases where you only want to do an operation once per element.
+
+## Events
+### urlChange
+Fires when Scratch dynamically changes the URL of the page. This usually happens when going inside/outside the editor, or into/outside full screen mode. This event does not trigger if the hash of the URL changes.  
+You can access `event.detail.oldUrl` and `event.detail.newUrl`
+#### Example:
+```js
+addon.tab.addEventListener("urlChange", function(event) {
+  console.log(`URL changed! It was previously ${event.detail.oldUrl}, it's now ${event.detail.newUrl}`);
+});
+```
 
 # addon.notifications
 **Available in persistent scripts.**  
