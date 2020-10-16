@@ -1,3 +1,4 @@
+
 Addons are located inside the `addons` folder. Each addon is inside its own folder as well.
 In order to tell the addon loader how the addon plans to work, addons use a standard `addon.json` file located at the root of the addon's folder.  
 
@@ -6,13 +7,13 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`description` (string, required)](#description-string-required)
 - [`tags` (array, required)](#tags-array-required)
 - [`permissions` (array)](#permissions-array)
-- [`persistent_scripts` (array)](#persistent_scripts-array)
+- [`persistentScripts` (array)](#persistentscripts-array)
 - [`userscripts` and `userstyles` (array)](#userscripts-and-userstyles-array)
-	- [`setting_match` (object)](#setting_match-object)
+	- [`settingMatch` (object)](#settingmatch-object)
 	- [`runAtComplete` (boolean, userscripts only)](#runatcomplete-boolean-userscripts-only)
 - [`options` (object)](#options-object)
 - [`credits` (object)](#credits-object)
-- [`enabled_by_default` (boolean)](#enabled_by_default-boolean)
+- [`enabledByDefault` (boolean)](#enabledbydefault-boolean)
 - [`warning` (string)](#warning-string)
 - [`traps` (boolean)](#traps-boolean)
 
@@ -33,8 +34,8 @@ Other options are: `theme`, `beta`, `recommended`, `forums`.
 You can specify permissions by providing a `permissions` array.  
 Possible items: `"notifications"`, `"badge"`, `"clipboardWrite"`.  
 
-## `persistent_scripts` (array)
-You can add persistent scripts by providing a `persistent_scripts` array conformed of JS files (e.g. `["example.js"]`).
+## `persistentScripts` (array)
+You can add persistent scripts by providing a `persistentScripts` array conformed of JS files (e.g. `["example.js"]`).
 
 ## `userscripts` and `userstyles` (array)
 Declaring userscripts and userstyles is very similar.
@@ -53,16 +54,16 @@ Each object must specify the url to the userscript/userstyle through the `"url"`
 ]
 ```
 
-### `setting_match` (object)
-You can provide a `setting_match` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.
+### `settingMatch` (object)
+You can provide a `settingMatch` object that will result in your userscript/userstyle only running if the specified option is set to the specified value.
 ```json
 "userstyles": [
   {
     "url": "signature.css",
     "matches": ["https://scratch.mit.edu/discuss/topic/*"],
     "setting_match": {
-      "setting_id": "signature",
-      "setting_value": true
+      "settingId": "signature",
+      "settingValue": true
     }
   }
 ]
@@ -113,8 +114,8 @@ Example:
 ]
 ```
 
-## `enabled_by_default` (boolean)
-You can provide the `enabled_by_default` property and set it to `true` to specify if the addon should be enabled by default. Its default value is `false`.  
+## `enabledByDefault` (boolean)
+You can provide the `enabledByDfault` property and set it to `true` to specify if the addon should be enabled by default. Its default value is `false`.  
 Keep in mind, few addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
 
 ## `warning` (string)
