@@ -1,5 +1,5 @@
 **Get started:**  
-[Install the extension](Load-locally)  
+[Install the extension](Installing-Scratch-Addons)  
 [Addon basics](Addon-basics)  
 [Create an addon](creating-an-addon)  
 
