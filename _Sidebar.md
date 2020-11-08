@@ -1,3 +1,5 @@
+***Note: This wiki is in the process of being updated***
+
 **Get started:**  
 [Install the extension](Installing-Scratch-Addons)  
 [Addon basics](Addon-basics)  
