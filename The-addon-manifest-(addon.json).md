@@ -122,3 +122,9 @@ Shows some text in red below your addon's description within Scratch Addons' set
 
 ## `traps` (boolean)
 If set to `true`, userscripts for the addon will be able to use `addon.tab.traps`. Default value is `false`.
+
+## `presets` (object)
+TBA
+
+## `notice` (boolean)
+TBA
