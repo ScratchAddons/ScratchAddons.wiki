@@ -16,6 +16,8 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`enabledByDefault` (boolean)](#enabledbydefault-boolean)
 - [`warning` (string)](#warning-string)
 - [`traps` (boolean)](#traps-boolean)
+- [`presets` (object)](#presets-object)
+- [`notice` (string)](#notice-string)
 
 ## `name` (string, required)
 The name of the addon. Don't make it too long.  
@@ -126,5 +128,5 @@ If set to `true`, userscripts for the addon will be able to use `addon.tab.traps
 ## `presets` (object)
 TBA
 
-## `notice` (boolean)
+## `notice` (string)
 TBA
