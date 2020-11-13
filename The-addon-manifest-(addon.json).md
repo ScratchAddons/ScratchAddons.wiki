@@ -11,7 +11,7 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`userscripts` and `userstyles` (array)](#userscripts-and-userstyles-array)
 	- [`settingMatch` (object)](#settingmatch-object)
 	- [`runAtComplete` (boolean, userscripts only)](#runatcomplete-boolean-userscripts-only)
-- [`options` (object)](#options-object)
+- [`settings` (object)](#settings-object)
 - [`credits` (object)](#credits-object)
 - [`enabledByDefault` (boolean)](#enabledbydefault-boolean)
 - [`warning` (string)](#warning-string)
@@ -61,9 +61,9 @@ You can provide a `settingMatch` object that will result in your userscript/user
   {
     "url": "signature.css",
     "matches": ["https://scratch.mit.edu/discuss/topic/*"],
-    "setting_match": {
-      "settingId": "signature",
-      "settingValue": true
+    "settingMatch": {
+      "id": "signature",
+      "value": true
     }
   }
 ]
@@ -72,8 +72,7 @@ You can provide a `settingMatch` object that will result in your userscript/user
 Specifies whether the userscript should run after the page has loaded (after the window load event). If unspecified, `true` is assumed.  
 If set to `false`, the userscript is only guaranteed to run after the \<head> element of the document has loaded.
 
-
-## `options` (object)
+## `settings` (object)
 Options allow the addon's users to specify settings in Scratch Addons' settings panel. Inside your persistent scripts and userscripts, you can then access those settings with the `addon.settings` API.  
 Specify an `options` property and provide an array of option objects.
 
