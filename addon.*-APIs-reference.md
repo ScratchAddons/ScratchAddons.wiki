@@ -7,9 +7,9 @@ Allows addons to get information about themselves or the browser.
 ### Getters
 #### addon.self.id (string)
 The ID of the addon, in other words, the name of the folder.
-#### addons.self.dir (string)
+#### addon.self.dir (string)
 The directory where the addon resides.
-#### addons.self.browser (string)
+#### addon.self.browser (string)
 Returns either `chrome` or `firefox`, depending on the browser Scratch Addons is running at.
 
 
