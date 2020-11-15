@@ -33,7 +33,7 @@ This is a base you can use to start coding, make sure to change it in the future
   "name": "Aaaaaaaaaa my addon",
   "description": "Hello world!",
   "tags": ["community"],
-  "enabled_by_default": true
+  "enabledByDefault": true
 }
 ```
 For more information on what you can declare in the manifest, check [this article](The-addon-manifest-(addon.json)).
@@ -45,7 +45,7 @@ Go to `scratchAddonsFolder/addons/addons.json` and add the ID of your addon to t
 ## Step 8: Hello world
 Your addon does nothing at the moment, so it's a good time to check if everything we made previously worked.  
 Go to `chrome://extensions` and reload Scratch Addons by clicking the refresh symbol on its card.  
-Now, right click the Scratch Addons icon, and click "options".  
+Now, right-click the Scratch Addons icon, and click "options".  
 You should see your addon on the list!
 
 ## Step 9: The fun part, code!
