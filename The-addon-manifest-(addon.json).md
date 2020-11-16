@@ -120,7 +120,10 @@ You can provide the `enabledByDfault` property and set it to `true` to specify i
 Keep in mind, few addons will be enabled by default. If you want your addon to be enabled by default, please open a discussion issue.
 
 ## `warning` (string)
-Shows some text in red below your addon's description within Scratch Addons' settings page.
+Shows some text in red below your addon's description within Scratch Addons' settings page. For less important text, use notices.
+
+## `notice` (string)
+Shows text in yellow below your addon's description within Scratch Addons' settings page. It is a less important variant of warnings. For important text (like performance warnings), use warnings.
 
 ## `traps` (boolean)
 If set to `true`, userscripts for the addon will be able to use `addon.tab.traps`. Default value is `false`.
@@ -128,5 +131,3 @@ If set to `true`, userscripts for the addon will be able to use `addon.tab.traps
 ## `presets` (object)
 TBA
 
-## `notice` (string)
-TBA
