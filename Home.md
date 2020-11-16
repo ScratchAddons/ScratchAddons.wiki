@@ -1,5 +1,5 @@
-![](https://avatars1.githubusercontent.com/u/68296977?s=200&v=4)
+<img src="https://raw.githubusercontent.com/ScratchAddons/ScratchAddons/master/images/icon.svg" alt="Scratch Addons logo" align="right" width="128px"></img>
+# Welcome to Scratch Addons' wiki!
 
-Welcome to the ScratchAddons wiki!
 
 If you're looking into creating an addon, [start here](Creating-an-addon).
