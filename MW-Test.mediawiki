@@ -1,2 +1,0 @@
-<noinclude> Test </noinclude>
-Hi
