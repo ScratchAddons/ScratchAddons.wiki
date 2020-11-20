@@ -6,11 +6,11 @@
 
 ![Screenshot 2020-09-04 at 6 43 57 PM](https://user-images.githubusercontent.com/61319150/92291570-f0e65a00-eede-11ea-80ee-f32e340327d9.png)
 
-3: Once you have downloaded the zip file extract it to a new folder. Then go to your [Chrome browser extension settings](chrome://extensions) Once you're there click the toggle next to 'Developer mode' this turns on developer mode and allows you to install the addon from a file, instead of from the chrome webstore:
+3: Once you have downloaded the zip file extract it to a new folder. Then go to your [Chrome browser extension settings](chrome://extensions) or [Firefox addons settings](about://debugging#/runtime/this-firefox). Chrome Only: Once you're there click the toggle next to 'Developer mode' this turns on developer mode and allows you to install the addon from a file, instead of from the chrome webstore:
 
 ![image](https://user-images.githubusercontent.com/61319150/92291715-8550bc80-eedf-11ea-9ec1-6628c5b3fbc2.png)
 
-4: Once it's on you should see "Load unpacked". This will allow you to select a folder to upload.
+4: Once your there you should see "Load unpacked" or "Load temporary addon". This will allow you to select a folder to upload.
 
 ![image](https://user-images.githubusercontent.com/61319150/92291792-d3fe5680-eedf-11ea-9d62-8e02b262f575.png)
 
@@ -18,7 +18,7 @@
 
 ## Getting started
 To get started with Scratch Addons you need to access the settings page of the addon to see the functions of it.
-1: First click on the extensions icon at the top right of Chrome:
+1: First click on the extensions icon at the top right of Chrome or the addons icon in Firefox:
 
 ![image](https://user-images.githubusercontent.com/61319150/92291852-263f7780-eee0-11ea-844b-56bc41b28361.png)
 
