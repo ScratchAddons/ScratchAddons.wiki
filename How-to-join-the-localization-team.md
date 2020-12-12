@@ -1,9 +1,12 @@
-To join the localization team, you must:
+**Thanks for being interested on volunteering to translate Scratch Addons to other languages!**
 
-- Create a [Transifex](https://transifex.com/) account. Don't enter your real name; they will be public.
-- [Make your account Public](https://docs.transifex.com/account/managing-public-profile).
-- Go to the [Discussions](https://github.com/ScratchAddons/ScratchAddons/discussions/new) page.
-- Write your username on Transifex and the language, then click "Start discussion".
+Please follow these steps:
+
+- Create a free [Transifex](https://transifex.com/) account. Don't enter your real name; it will be public.
+- [Make your Transifex account Public](https://docs.transifex.com/account/managing-public-profile).
+- Create a GitHub account if you haven't yet, no need to use your real name either.
+- Go to the [Discussions](https://github.com/ScratchAddons/ScratchAddons/discussions/new) tab of this repository.
+- Click "new discussion", and mention your username on Transifex and the language you want to translate to.
 
 Notes:
 
