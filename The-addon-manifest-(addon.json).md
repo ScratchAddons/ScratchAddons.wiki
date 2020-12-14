@@ -76,7 +76,7 @@ If set to `false`, the userscript is only guaranteed to run after the \<head> el
 
 ## `settings` (object)
 Options allow the addon's users to specify settings in Scratch Addons' settings panel. Inside your persistent scripts and userscripts, you can then access those settings with the `addon.settings` API.  
-Specify an `options` property and provide an array of option objects.
+Specify an `settings` property and provide an array of option objects.
 
 The properties of the object are as follows. All properties are required.
 - `"name"`: the user visible text for the option.   
@@ -86,7 +86,7 @@ The properties of the object are as follows. All properties are required.
 - `"potential_values"`: for `"select"` type only. Array of strings.
 
 ```json
-"options": [
+"settings": [
   {
     "name": "Send notifications",
     "id": "send_notifications",
