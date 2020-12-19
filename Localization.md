@@ -7,7 +7,7 @@ Here are some pages about Scratch Addons' localization (l10n).
 
 ## For Translators
 - [How to join the localization team](How-to-join-the-localization-team)
-- [Translating Scratch Addons](Translating-Scratch-Addons)
+- [Translating Scratch Addons](Translating-Scratch-Addons) _Needs writing_
 
 ## For Admins
 - [Pushing and pulling messages](Pushing-and-Pulling-Messages) _Needs writing_
