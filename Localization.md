@@ -2,7 +2,7 @@ Here are some pages about Scratch Addons' localization (l10n).
 
 ## For Addon Developers
 - [Localizing addons](Localizing-addons)
-- [Localizing background](Localizing-background)
+- [Localizing background](Localizing-background) _Needs writing_
 - [Technical specs of addons-l10n translation](https://github.com/ScratchAddons/ScratchAddons/blob/master/addons-l10n/README.md)
 
 ## For Translators
@@ -10,4 +10,4 @@ Here are some pages about Scratch Addons' localization (l10n).
 - [Translating Scratch Addons](Translating-Scratch-Addons)
 
 ## For Admins
-- [Pushing and pulling messages](Pushing-and-Pulling-Messages)
+- [Pushing and pulling messages](Pushing-and-Pulling-Messages) _Needs writing_
