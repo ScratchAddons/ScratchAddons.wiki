@@ -6,7 +6,7 @@ If you're interested in helping, please follow these steps:
 - Create a free [Transifex](https://transifex.com/) account. Don't enter your real name; it will be public.
 - [Make your Transifex account Public](https://docs.transifex.com/account/managing-public-profile).
 - Create a GitHub account if you haven't yet, no need to use your real name either.
-- Go to the [Want to Translate?](https://github.com/ScratchAddons/ScratchAddons/discussions/1052) page.
+- Go to the "[Want to Translate?](https://github.com/ScratchAddons/ScratchAddons/discussions/1052)" post.
 - Post your username on Transifex and the language you want to translate to.
 
 Notes:
