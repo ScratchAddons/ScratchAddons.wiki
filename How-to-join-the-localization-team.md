@@ -1,4 +1,5 @@
-**Thanks for being interested on volunteering to translate Scratch Addons to other languages!**  
+**Thanks for being interested on volunteering to translate Scratch Addons to other languages!**
+
 Scratch Addons is a non-profit open source project where volunteer web developers maintain the extension and create its addons. Even if you haven't ever coded a single line of JavaScript, you can still help us achieve our goal of making everyone's experience with Scratch better! All you need to do is know another language, and spend a few minutes a week translating any new words or sentences Scratch Addons might have added during that period, so that anyone that speaks that language can use Scratch Addons in their native language, instead of having to understand English.
 
 If you're interested in helping, please follow these steps:
