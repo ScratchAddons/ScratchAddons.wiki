@@ -8,6 +8,5 @@
 [addon.json (addon manifest)](The-addon-manifest-(addon.json))  
 [addon.* APIs](addon.*-APIs-reference)  
 [Redux](Redux)
+[Design](Design)
 
-
-*Note: This wiki is in the process of being updated*
