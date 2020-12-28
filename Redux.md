@@ -2,7 +2,7 @@ Scratch Addons now supports getting and modifying Redux state!
 
 ## Keep in mind
 - Redux only applies on new page (ones with new navigation bar, including editor)
-- Some extensions conflict with ScratchAddons' Redux feature. Do not use this when unnecessary - [[Fake redux state]] is often enough.
+- Some extensions conflict with ScratchAddons' Redux feature. Do not use this when unnecessary.
 - We expect readers to have basic knowledge on Redux and Scratch's reducers.
 
 ## Get redux state
