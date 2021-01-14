@@ -14,6 +14,6 @@ Notes:
 
 - Scratch must be translated in that language.
 - It may take a few days before your request is accepted.
-- If you get accepted you'll get added to the [website's contributors page](https://scratchaddons.com/contributors)
+- If you get accepted, you may be added to the [website's contributors page](https://scratchaddons.com/contributors).
 
 **If you have any questions about translating, feel free to [open a discussion](https://github.com/ScratchAddons/ScratchAddons/discussions) (GitHub account required) or [send feedback](https://scratchaddons.com/feedback) (no account required, but make sure to specify your Scratch username).**
