@@ -1,1 +1,1 @@
-##### © 2021 Scratch Addons contributors
+##### © 2020-2021 Scratch Addons contributors
