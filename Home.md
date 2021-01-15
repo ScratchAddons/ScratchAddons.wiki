@@ -3,3 +3,9 @@
 
 
 If you're looking into creating an addon, [start here](Creating-an-addon).
+
+If you want to help localize the extension, [learn how here](How-to-join-the-localization-team).
+
+If you need help installing the extension, [look here](Installing-Scratch-Addons).
+
+If you are interested in the design of the project, [look here](Design)
