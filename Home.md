@@ -8,4 +8,4 @@ If you want to help localize the extension, [learn how here](How-to-join-the-loc
 
 If you need help installing the extension, [look here](Installing-Scratch-Addons).
 
-If you are interested in the design of the project, [look here](Design)
+If you are interested in the design of the project, [look here](Design).
