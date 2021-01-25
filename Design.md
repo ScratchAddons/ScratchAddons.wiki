@@ -2,10 +2,13 @@
 We use iconify UIL (Unicons) icons. See them at https://iconify.design/icon-sets/uil/. Please only use icons from this set unless you have explicit permission to do so. When adding an icon, download it to ``/images/icons/iconname.svg``. 
 
 ## Colors
-TBW<sup>1</sup>
+Our color theme is orange ![#1589F0](https://via.placeholder.com/15/ff7b26/000000?text=+) `#ff7b26` and white ![#fff](https://via.placeholder.com/15/fff/000000?text=+) `#ff7b26` these colors make up the top bar on our webpages, as well as some other elements. 
 
+For our dark theme, our main colors are ![#1589F0](https://via.placeholder.com/15/2a2a2a/000000?text=+) `#2a2a2a` ![#1589F0](https://via.placeholder.com/15/222/000000?text=+) `#222` ![#1589F0](https://via.placeholder.com/15/000/000000?text=+) `#000`.
+
+For our light theme, our main colors are ![#1589F0](https://via.placeholder.com/15/f0f0f0/000000?text=+) `#f0f0f0` ![#f0f0f0](https://via.placeholder.com/15/aaa/000000?text=+) `#aaa` ![#1589F0](https://via.placeholder.com/15/dddddd/000000?text=+) `#dddddd`.
+
+There are of course many other colors we use around our pages, but these colors are most common.
 
 ## Logo
-Our logo is <img src="https://raw.githubusercontent.com/ScratchAddons/ScratchAddons/master/images/icon.svg" alt="Scratch Addons logo"  width="50px">. Use it from the path``/images/icon.svg``, or ``/images/icon.png`` for full scale versions, and ``/images/extension-icon.svg``, or ``/images/extension-icon.png`` for smaller scale versions. 
-
-<sup>1</sup> To be written
+Our logo is <img src="https://raw.githubusercontent.com/ScratchAddons/ScratchAddons/master/images/icon.svg" alt="Scratch Addons logo"  width="50px">. Use it from the path ``/images/icon.svg``, or ``/images/icon.png`` for full scale versions, and ``/images/extension-icon.svg``, or ``/images/extension-icon.png`` for smaller scale versions. 
