@@ -25,10 +25,11 @@ To get started with Scratch Addons you need to access the settings page of the a
 2: Now locate Scratch Addons in that list and click the 3 dots next to it:
 
 ![image](https://user-images.githubusercontent.com/61319150/92291913-6e5e9a00-eee0-11ea-8665-42a0975a6380.png)
+
 ![image](https://user-images.githubusercontent.com/61319150/92291930-7cacb600-eee0-11ea-9eda-be2bfac3f369.png)
 
 3: Now click options and you will be taken to the settings page of Scratch Addons: 
 
-![image](https://user-images.githubusercontent.com/61319150/92291987-b1207200-eee0-11ea-8de4-923664f1914c.png)
+![image](https://user-images.githubusercontent.com/72760579/106409713-32881c00-640f-11eb-8b7d-d897966323e0.png)
 
 4: Feel free to look through the addons and turn on/off whatever you want! Enjoy Scratch Addons!
