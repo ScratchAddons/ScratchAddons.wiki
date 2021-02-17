@@ -7,6 +7,6 @@
 **Documentation:**  
 [addon.json (addon manifest)](The-addon-manifest-(addon.json))  
 [addon.* APIs](addon.*-APIs-reference)  
-[Redux](Redux)
+[Redux](Redux)  
 [Design](Design)
 
