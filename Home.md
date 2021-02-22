@@ -9,3 +9,7 @@ If you want to help localize the extension, [learn how here](How-to-join-the-loc
 If you need help installing the extension, [look here](Installing-Scratch-Addons).
 
 If you are interested in the design of the project, [look here](Design).
+
+Have questions about ScratchAddons? [Ask here](https://github.com/ScratchAddons/ScratchAddons/discussions)!
+
+Ideas for new addons can go in the [issues tab](https://github.com/ScratchAddons/ScratchAddons/issues).
