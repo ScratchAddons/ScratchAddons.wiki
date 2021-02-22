@@ -1,3 +1,29 @@
+This API can be used within your addons, which can provide useful things such as access to the real blockly, Scratch's vm, etc.
+
+## Table of contents
+- [`addon.self`](#addonself)
+    - [`Getters`](#getters)
+- [`addon.settings`](#addonsettings)
+    - [`Functions`](#functions)
+    - [`Events`](#events)
+- [`addon.auth`](#addonauth)
+    - [`Getters`](#getters-1)
+    - [`Events`](#events-1)
+- [`addon.account`](#addonaccount)
+    - [`Functions`](#functions-1)
+- [`addon.fetch`](#addonfetch)
+- [`addon.tab`](#addontab)
+    - [`Sub-APIs`](#sub-apis)
+    - [`Getters`](#getters-2)
+    - [`Functions`](#functions-2)
+    - [`Events`](#events-2)
+- [`addon.notifications`](#addonnotifications)
+    - [`Functions`](#functions-3)
+    - [`Events`](#events-3)
+- [`addon.badge`](#addonbadge)
+    - [`Getters & setters`](#getters--setters)
+
+
 ## addon.self
 **Available in persistent scripts.**  
 **Available in userscripts.**
