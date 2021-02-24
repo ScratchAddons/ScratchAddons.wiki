@@ -112,6 +112,7 @@ Returns a promise that resolves to the requested messages, or `null` if somethin
 
 
 ## addon.fetch
+### DEPRECATED. Please set the headers manually if possible.
 **Available in persistent scripts.**  
 **Available in userscripts.**
 
