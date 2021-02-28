@@ -11,7 +11,6 @@ This API can be used within your addons, which can provide useful things such as
     - [`Events`](#events-1)
 - [`addon.account`](#addonaccount)
     - [`Functions`](#functions-1)
-- [`addon.fetch`](#addonfetch)
 - [`addon.tab`](#addontab)
     - [`Sub-APIs`](#sub-apis)
     - [`Getters`](#getters-2)
@@ -109,25 +108,6 @@ Returns a promise that resolves to an integer (the unread message count for the 
 **NOT available in userscripts!! Not recommended for general use. This method exists to avoid duplicated work between Scratch Notifier and Scratch Messaging.**  
 `opts`: object with an `offset` property, default is 0. Messages limit is always 40.  
 Returns a promise that resolves to the requested messages, or `null` if something failed.
-
-
-## addon.fetch
-### DEPRECATED. Please set the headers manually if possible.
-**Available in persistent scripts.**  
-**Available in userscripts.**
-
-`addon.fetch` is a built-in function similar to the native browser API `globalThis.fetch`.  
-It works identically except when sending a request. `addon.fetch` automatically sends any required authentication headers Scratch might look for.  
-By using this API, you do not have to worry about CSRF token, the X-Token, etc.  
-**`addon.fetch` must only be used for requests to `api.scratch.mit.edu` or `scratch.mit.edu`; don't try to use it with any other origins or subdomains. For those, use the native browser's `fetch()` function (without `addon.` before it).**
-
-##### Example:
-```js
-// Using normal globalThis.fetch, this would require specifying the X-Token header.
-const res = await addon.fetch(`https://api.scratch.mit.edu/users/${addon.auth.username}/message`);
-const messages = await res.json();
-console.log(messages[0]);
-```
 
 
 ## addon.tab
