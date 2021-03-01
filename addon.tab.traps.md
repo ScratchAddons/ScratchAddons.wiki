@@ -1,11 +1,11 @@
+# This page is out of date and is in need of a rewrite. If you know anything about traps, please contribute!
 `addon.tab.traps` is a public API for userscripts that can be used to obtain objects that are not otherwise available. The actual traps are coded at [prototype-handler](https://github.com/ScratchAddons/ScratchAddons/blob/master/content-scripts/prototype-handler.js).
 
-prototype-handler is also responsible for creating "fake redux state". They share some APIs with "Once" traps, but is very different and is documented at [Fake redux state](Fake-redux-state) separately.  
+They share some APIs with "Once" traps, but is very different and is documented at [Fake redux state](Fake-redux-state) separately.  
 
-**Starting on v1.1.0, using this API requires specifying `"traps": true` in the manifest.**
 
 # Examples
-[move-your-cat](https://github.com/ScratchAddons/ScratchAddons/blob/master/addons/move-your-cat/userscript.js) addon shows basic examples on how to access trapped objects. [editor-stepping](https://github.com/ScratchAddons/ScratchAddons/blob/master/addons/editor-stepping/userscript.js) addon shows how to manipulate `Thread` object trapped.
+[editor-stepping](https://github.com/ScratchAddons/ScratchAddons/blob/master/addons/editor-stepping/userscript.js) addon shows how to manipulate `Thread` object trapped.
 
 # Trap terminology
 There are two types of traps, named after how many times they get trapped. Singleton instance like VM or ScratchBlocks get trapped only once per trap, so they are called "Once". Objects like Thread can get trapped multiple times, so they are called "Many".
