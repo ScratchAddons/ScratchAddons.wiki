@@ -20,6 +20,7 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`l10n` (boolean)](#l10n-boolean)
 - [`libraries` (array)](#libraries-array)
 - [`popup` (object)](#popup-object)
+- [`dynamicDisable` (boolean)](#dynamicDisable-boolean)
 
 ## `name` (string, required)
 The name of the addon. Don't make it too long.  
@@ -86,6 +87,7 @@ The properties of the object are as follows. All properties are required.
 - `"type"`: either `"boolean"` (a checkbox), `"positive_integer"` (an input box that only allows 0 and above), `"string"` (up to 100 chars),`"color"` (a browser color input that returns a hex code)  or `"select"` (see `"potential_values"`).  
 - `"default"`: the default value for the option. A boolean, string, or number, depending on the specified type.  
 - `"potential_values"`: for `"select"` type only. Array of strings.
+- `"allowTransparency"`: for `"color"` type only. Boolean.
 
 ```json
 "settings": [
@@ -178,3 +180,6 @@ Example:
     "fullscreen": true
   },
 ```
+
+## `dynamicDisable` (boolean)
+Indicates whether the addon's scripts should be considered disabled when disabled as the page is running. Defaults to `false`.
