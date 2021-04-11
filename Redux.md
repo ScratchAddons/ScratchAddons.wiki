@@ -1,4 +1,4 @@
-Scratch Addons now supports getting and modifying Redux state!
+Scratch Addons supports getting and modifying Redux state!
 
 ## Keep in mind
 - Redux only applies on new page (ones with new navigation bar, including editor)
