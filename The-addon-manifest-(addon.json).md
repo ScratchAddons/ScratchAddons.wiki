@@ -171,7 +171,7 @@ Indicates whether localization files for the addon should be loaded. Defaults to
 An array of libraries that the addon uses.
 
 ## `popup` (object)
-When added, creates a popup in the browser popup.
+When added, creates a new popup tab in the browser popup.
 Example:
 ```
   "popup": {
