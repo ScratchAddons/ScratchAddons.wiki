@@ -68,7 +68,7 @@ Then, head to the [addon.settings documentation](addon.*-APIs-reference#addonset
 
 ## Step 11: Before publishing your addon
 Now that your addon works, let's make sure we can add it to the addon library.  
-Make sure your addon's manifest is suitable, [more info here](The-addon-manifest-(addon.json)). Keep close attention to the name, description and tags of your addon. Make sure to set `"enabledByDefault"` to `false`.  
+Make sure your addon's manifest is suitable, [more info here](The-addon-manifest-(addon.json)). Keep close attention to the name, description and tags of your addon. Make sure to set `"enabledByDefault"` to `false` or remove it.  
 Make sure your addon doesn't break other addons.  
 Make sure your code is understandable; having unnecessary comments is better than no comments.
 
