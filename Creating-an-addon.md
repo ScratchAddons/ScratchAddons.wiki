@@ -33,7 +33,7 @@ This is a base you can use to start coding, make sure to change it in the future
   "name": "Aaaaaaaaaa my addon",
   "description": "Hello world!",
   "tags": ["community"],
-  "enabledByDefault": true
+  "enabledByDefault": false
 }
 ```
 For more information on what you can declare in the manifest, check [this article](The-addon-manifest-(addon.json)).
@@ -67,7 +67,7 @@ Then, head to the [addon.settings documentation](addon.*-APIs-reference#addonset
 
 ## Step 11: Before publishing your addon
 Now that your addon works, let's make sure we can add it to the addon library.  
-Make sure your addon's manifest is suitable, [more info here](The-addon-manifest-(addon.json)). Keep close attention to the name, description and tags of your addon. Make sure to set `"enabled_by_default"` to `false`.  
+Make sure your addon's manifest is suitable, [more info here](The-addon-manifest-(addon.json)). Keep close attention to the name, description and tags of your addon. Make sure to set `"enabledByDefault"` to `false`.  
 Make sure your addon doesn't break other addons.  
 Make sure your code is understandable; having unnecessary comments is better than no comments.
 
