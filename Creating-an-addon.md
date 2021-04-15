@@ -38,6 +38,7 @@ This is a base you can use to start coding, make sure to change it in the future
 ```
 For more information on what you can declare in the manifest, check [this article](The-addon-manifest-(addon.json)).
 
+
 ## Step 7: Tell Scratch Addons what your addon's ID is
 Scratch Addons can't find new folders by itself, so you have to add the name to a special file.  
 Go to `scratchAddonsFolder/addons/addons.json` and add the ID of your addon to the array.
@@ -46,7 +47,7 @@ Go to `scratchAddonsFolder/addons/addons.json` and add the ID of your addon to t
 Your addon does nothing at the moment, so it's a good time to check if everything we made previously worked.  
 Go to `chrome://extensions` and reload Scratch Addons by clicking the refresh symbol on its card.  
 Now, right-click the Scratch Addons icon, and click "options".  
-You should see your addon on the list!
+You should see your addon on the list! Once you find it, enable it, and set any settings that you may have.
 
 ## Step 9: The fun part, code!
 *Before proceeding, make sure you read the wiki article linked in step 1.*  
