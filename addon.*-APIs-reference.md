@@ -3,22 +3,23 @@ This API can be used within your addons, which can provide useful things such as
 ## Table of contents
 - [`addon.self`](#addonself)
     - [`Getters`](#getters)
+    - [`Events`](#events)
 - [`addon.settings`](#addonsettings)
     - [`Functions`](#functions)
-    - [`Events`](#events)
+    - [`Events`](#events-1)
 - [`addon.auth`](#addonauth)
     - [`Getters`](#getters-1)
-    - [`Events`](#events-1)
+    - [`Events`](#events-2)
 - [`addon.account`](#addonaccount)
     - [`Functions`](#functions-1)
 - [`addon.tab`](#addontab)
     - [`Sub-APIs`](#sub-apis)
     - [`Getters`](#getters-2)
     - [`Functions`](#functions-2)
-    - [`Events`](#events-2)
+    - [`Events`](#events-3)
 - [`addon.notifications`](#addonnotifications)
     - [`Functions`](#functions-3)
-    - [`Events`](#events-3)
+    - [`Events`](#events-4)
 - [`addon.badge`](#addonbadge)
     - [`Getters & setters`](#getters--setters)
 
@@ -36,6 +37,14 @@ The ID of the addon, in other words, the name of the folder.
 The directory where the addon resides.
 #### addon.self.browser (string)
 Returns either `chrome` or `firefox`, depending on the browser Scratch Addons is running at.
+#### addon.self.enabledLate (boolean)
+Returns true if the addon was dynamically enabled. Otherwise, false.
+
+### Events
+#### disabled
+Fires when the addon gets disabled and has the `dynamicDisable` manifest property
+#### reenabled
+Fires when the addon gets reenabled after being disabled.
 
 
 ## addon.settings
