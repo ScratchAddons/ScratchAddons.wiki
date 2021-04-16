@@ -135,6 +135,8 @@ Returns a promise that resolves to the found element when an element matching th
 If the element already exists, it automatically resolves.  
 Takes the same argument as `document.querySelectorAll`.  
 If the options object includes `{markAsSeen: true}`, the returned element will be marked as seen by the addon, and will be blacklisted for any future calls to `waitForElement()`, no matter the selector or options object given to it. This is useful for cases where you only want to do an operation once per element.
+#### addon.tab.displayNoneWhileDisabled(el, optionalOptionsObject)
+Hides the given element with `display: none` when the addon is disabled. If the addon is enabled, it will set the display of the element to options.display which defaults as "".
 
 ### Events
 #### urlChange
