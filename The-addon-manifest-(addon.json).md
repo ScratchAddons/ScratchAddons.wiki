@@ -21,6 +21,10 @@ In order to tell the addon loader how the addon plans to work, addons use a stan
 - [`libraries` (array)](#libraries-array)
 - [`popup` (object)](#popup-object)
 - [`dynamicDisable` (boolean)](#dynamicDisable-boolean)
+- [`dynamicEnable` (boolean)](#dynamicEnable-boolean)
+- [`injectAsStyleElt` (boolean)](#injectAsStyleElt-boolean)
+- [`updateUserstylesOnSettingsChange` (boolean)](#updateUserstylesOnSettingsChange-boolean)
+
 
 ## `name` (string, required)
 The name of the addon. Don't make it too long.  
@@ -183,3 +187,12 @@ Example:
 
 ## `dynamicDisable` (boolean)
 Indicates whether the addon's scripts should be considered disabled when disabled as the page is running. Defaults to `false`.
+
+## `dynamicEnable` (boolean)
+Indicates whether the addon's scripts should be considered enabled when enabled as the page is running. Defaults to `false`.
+
+## `injectAsStyleElt` (boolean)
+Indicates whether the addon's userstyles should be injected as style elements rather than link elements. Defaults to `false`.
+
+## `updateUserstylesOnSettingsChange` (boolean)
+Indicates whether the addon's userstyles should be removed and rematched to the new settings. Defaults to `false`.
